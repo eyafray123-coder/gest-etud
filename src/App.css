@@ -1,0 +1,171 @@
+/* General page */
+.home-page {
+  min-height: 100vh;
+  background: #f4f7fc;
+  padding: 50px 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+.header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.header h1 {
+  font-size: 36px;
+  color: #1e3a8a;
+  margin-bottom: 15px;
+}
+
+.header p {
+  font-size: 16px;
+  color: #64748b;
+}
+
+/* Section title */
+.section-title {
+  text-align: center;
+  color: #1e293b;
+  margin-bottom: 35px;
+  font-size: 26px;
+}
+
+/* Cards container */
+.roles-container {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+/* Individual card */
+.role-card {
+  background: white;
+  width: 280px;
+  padding: 35px 25px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.role-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(37, 99, 235, 0.15);
+}
+
+/* Icon */
+.role-icon {
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+
+/* Card title */
+.role-card h2 {
+  color: #1e3a8a;
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+/* Card description */
+.role-card p {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.6;
+  min-height: 70px;
+}
+
+/* Card button */
+.role-card button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: 0.3s;
+}
+
+.role-card button:hover {
+  background: #1d4ed8;
+}
+
+/* Login page */
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f4f7fc;
+}
+
+.login-card {
+  background: white;
+  width: 380px;
+  max-width: 90%;
+  padding: 35px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.login-card h1 {
+  color: #1e3a8a;
+}
+
+.login-card form {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  gap: 10px;
+}
+
+.login-card label {
+  color: #334155;
+  font-weight: bold;
+}
+
+.login-card input {
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.login-card form button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.back-button {
+  margin-top: 20px;
+  background: transparent;
+  color: #2563eb;
+  border: none;
+  cursor: pointer;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .header h1 {
+    font-size: 28px;
+  }
+
+  .roles-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .role-card {
+    width: 100%;
+    max-width: 350px;
+  }
+}
